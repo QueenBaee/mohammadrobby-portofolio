@@ -20,6 +20,7 @@
 
     <!-- Libraries Stylesheet -->
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.theme.default.min.css" rel="stylesheet">
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
 
     <!-- Customized Bootstrap Stylesheet -->
@@ -110,6 +111,25 @@
             font-size: 14px;
             font-weight: 700;
         }
+        /* Portfolio carousel */
+        .portfolio-carousel .owl-stage { display: flex; }
+        .portfolio-carousel .owl-item { display: flex; height: auto; }
+        .portfolio-carousel .portfolio-item { width: 100%; }
+        .portfolio-carousel .owl-nav { text-align: center; margin-top: 10px; }
+        .portfolio-carousel .owl-nav button.owl-prev,
+        .portfolio-carousel .owl-nav button.owl-next {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: #007bff !important;
+            color: #fff !important;
+            font-size: 20px !important;
+            line-height: 42px !important;
+            margin: 0 5px;
+        }
+        .portfolio-carousel .owl-nav button.owl-prev:hover,
+        .portfolio-carousel .owl-nav button.owl-next:hover { background: #0056b3 !important; }
+        .portfolio-carousel .owl-dots { text-align: center; margin-top: 10px; }
     </style>
 </head>
 
@@ -332,8 +352,8 @@
                 <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Gallery</h1>
                 <h1 class="position-absolute text-uppercase text-primary">My Portfolio</h1>
             </div>
-            <div class="row portfolio-container">
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+            <div class="portfolio-container owl-carousel portfolio-carousel">
+                <div class="mb-4 portfolio-item first">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/spa.png" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -352,7 +372,7 @@
                             waktu nyata berdasarkan perawatan sebelumnya, serta integrasi dengan sistem manajemen spa untuk kemudahan operasional.</p>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                <div class="mb-4 portfolio-item second">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/salama.png" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -371,7 +391,7 @@
                             dan strategi pengadaan bahan baku dengan lebih efektif.</p>
                         </div>  
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                <div class="mb-4 portfolio-item third">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/absensi.png" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -389,7 +409,7 @@
                             laporan statistik yang membantu pihak administrasi dalam memantau kinerja dan kehadiran guru secara efektif.</p>
                         </div> 
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                <div class="mb-4 portfolio-item first">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/sepatu.png" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -408,7 +428,7 @@
                             dan kepuasan pelanggan dengan menyediakan desain visual yang menarik dan fungsional.</p>
                         </div> 
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                <div class="mb-4 portfolio-item second">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/kasflow.png" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -424,7 +444,7 @@
                         <p class="project-links"><a href="https://billing.fitnet.my.id" target="_blank">Live Demo</a></p>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                <div class="mb-4 portfolio-item third">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/epro.png" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -439,7 +459,7 @@
                     </div>
                 </div>
 
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                <div class="mb-4 portfolio-item first">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/bintanglima.jpg" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -454,7 +474,7 @@
                         <p class="project-tech">Laravel 13, Filament 5, Tailwind CSS</p>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                <div class="mb-4 portfolio-item second">
                     <div class="position-relative overflow-hidden mb-2">
                         <img class="img-fluid rounded w-100" src="img/haseera.jpg" alt="">
                         <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
@@ -470,7 +490,7 @@
                         <p class="project-links"><a href="https://haseeradigitalcreative.com" target="_blank">Live Site</a></p>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                <div class="mb-4 portfolio-item">
                     <div class="project-card">
                         <h5>Kasbot &mdash; Telegram Finance Bot</h5>
                         <p>Bot Telegram pencatat keuangan pribadi dengan ledger yang bisa diaudit: pemasukan, tagihan, anggaran mingguan, pengingat gajian, dan rekap harian.</p>
@@ -584,7 +604,6 @@
     <script src="lib/easing/easing.min.js"></script>
     <script src="lib/waypoints/waypoints.min.js"></script>
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
     <script src="lib/lightbox/js/lightbox.min.js"></script>
 
     <!-- Contact Javascript File -->
