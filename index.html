@@ -77,6 +77,39 @@
             font-size: 14px;
             margin: 0;
         }
+        /* Project cards without a screenshot (new client projects) */
+        .project-card {
+            background: #fff;
+            border: 2px solid #dee2e6;
+            border-radius: 12px;
+            padding: 25px 20px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        .project-card:hover {
+            border-color: #007bff;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,123,255,0.15);
+        }
+        .project-card h5 {
+            font-weight: 700;
+            color: #343a40;
+            margin-bottom: 8px;
+        }
+        .project-card p {
+            color: #6c757d;
+            font-size: 14px;
+        }
+        .project-tech {
+            font-size: 13px;
+            color: #007bff;
+            font-weight: 700;
+        }
+        .project-links a {
+            margin-right: 14px;
+            font-size: 14px;
+            font-weight: 700;
+        }
     </style>
 </head>
 
@@ -94,6 +127,7 @@
                 <a href="#home" class="nav-item nav-link active">Home</a>
                 <a href="#about" class="nav-item nav-link">About</a>
                 <a href="#qualification" class="nav-item nav-link">Quality</a>
+                <a href="#services" class="nav-item nav-link">Services</a>
                 <a href="#portfolio" class="nav-item nav-link">Portfolio</a>
                 <a href="#certificates" class="nav-item nav-link">Certificates</a>
                 <a href="#contact" class="nav-item nav-link">Contact</a>
@@ -133,7 +167,7 @@
                     <h3 class="text-white font-weight-normal mb-3">I'm</h3>
                     <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">Mohammad Robby</h1>
                     <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
-                    <div class="typed-text d-none">Web Designer, Web Developer, Backend Developer, Embedded Developer</div>
+                    <div class="typed-text d-none">Full-Stack Developer, Backend Developer, Network Engineer</div>
                 </div>
             </div>
         </div>
@@ -153,9 +187,9 @@
                     <img class="img-fluid rounded w-100" style="height:50%;"src="img/foto2.jpg" alt="">
                 </div>
                 <div class="col-lg-7">
-                    <h3 class="mb-4">Web Developer & Networking Enthusiast</h3>
+                    <h3 class="mb-4">NOC Engineer &amp; Full-Stack Developer</h3>
 <p>
-    Saya adalah fresh graduate Teknik Informatika yang memiliki minat yang mendalam pada pengembangan website khususnya dengan PHP dan Laravel, serta pengalaman dalam dunia networking dan embedded systems. Saya memiliki keahlian dalam membangun aplikasi web yang dinamis dan efisien menggunakan Laravel, serta pengetahuan dalam konfigurasi jaringan dan pengembangan sistem embedded.
+    Saya adalah Network Operations Center (NOC) Engineer di PT Naraya Telematika dan freelance Full-Stack Developer yang berbasis di Malang. Sehari-hari saya menjaga infrastruktur jaringan ISP tetap berjalan &mdash; routing, BGP, PPPoE, OLT &mdash; dan di luar jam kerja saya membangun aplikasi web untuk klien: company profile, CMS, sistem billing, sampai dashboard monitoring. Saya bekerja dengan Laravel, Filament, Vue, dan Docker. Bagi saya, software yang bagus adalah yang langsung bisa dipakai operasional, bukan sekadar demo.
 </p>
                     <div class="row mb-3">
                         <div class="col-sm-6 py-2"><h6>Name: <span class="text-secondary">Mohammad Robby</span></h6></div>
@@ -230,7 +264,7 @@
                         <div class="position-relative mb-4">
                             <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
                             <h5 class="font-weight-bold mb-1">Network Operation Center (NOC)</h5>
-                            <p class="mb-2"><strong>PT Naraya Telematika</strong> | <small>Mei 2025 - Sekarang</small></p>
+                            <p class="mb-2"><strong>PT Naraya Telematika</strong> | <small>Juni 2025 - Sekarang</small></p>
                             <p>Memantau dan mengelola infrastruktur jaringan secara real-time untuk memastikan ketersediaan dan performa layanan jaringan. 
                                 Bertanggung jawab dalam deteksi dini gangguan jaringan, koordinasi penanganan insiden, serta menjaga kestabilan dan 
                                 keandalan jaringan secara keseluruhan.</p>
@@ -241,6 +275,55 @@
         </div>
     </div>
     <!-- Qualification End -->
+
+
+    <!-- Services Start -->
+    <div class="container-fluid py-5" id="services">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Services</h1>
+                <h1 class="position-absolute text-uppercase text-primary">My Services</h1>
+            </div>
+            <div class="row mt-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-code"></i></div>
+                        <h5>Pengembangan Web App &amp; CMS</h5>
+                        <p>Company profile, CMS, dashboard, dan aplikasi web custom. Dibangun dengan Laravel + Filament + Vue, dengan admin panel yang mudah dipakai tim non-teknis.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-server"></i></div>
+                        <h5>Sistem Billing &amp; Integrasi RADIUS</h5>
+                        <p>Billing pelanggan ISP yang terhubung ke FreeRADIUS: manajemen pelanggan dan paket, invoice, isolasi otomatis saat menunggak, dan disconnect via CoA.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+                        <h5>Automation &amp; Integrasi API</h5>
+                        <p>Otomasi alur kerja bisnis (n8n / Laravel) dan integrasi API: sinkronisasi data antar sistem, notifikasi otomatis, dan pembuatan dokumen/resi.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                        <h5>Integrasi AI</h5>
+                        <p>AI di dalam aplikasi web: chatbot, rekomendasi, dan analisis data &mdash; termasuk AI agent untuk otomasi tugas berulang.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+                        <h5>Network &amp; Infrastructure</h5>
+                        <p>Perancangan dan pengelolaan jaringan ISP: MikroTik, BGP, OLT/FTTH, serta monitoring dengan Zabbix, Grafana, dan Uptime Kuma.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services End -->
 
     <!-- Portfolio Start -->
     <div class="container-fluid pt-5 pb-3" id="portfolio">
@@ -335,8 +418,10 @@
                         </div>
                     </div>
                     <div class="portfolio-description mt-3">
-                        <h5 class="font-weight-bold">Kasflow — Point of Sale & Financial Management System</h5>
-                        <p class="text-muted">Aplikasi POS berbasis web modern yang dirancang untuk UMKM. Dibangun dengan Laravel 11, Vue.js 3, Inertia.js, dan Tailwind CSS. Menghadirkan antarmuka kasir yang dioptimalkan untuk kecepatan transaksi (~5 detik), dashboard pelaporan komprehensif, sistem multi-tenant dengan Row-Level Isolation, serta Role-Based Access Control (RBAC) untuk pemisahan akses Owner dan Kasir. Menerapkan Service Layer Pattern untuk kode yang modular dan maintainable.</p>
+                        <h5 class="font-weight-bold">Kasflow + FreeRADIUS &mdash; Sistem Billing ISP</h5>
+                        <p class="text-muted">Sistem billing pelanggan yang terhubung ke FreeRADIUS: pelanggan, paket, invoice, isolasi otomatis saat menunggak, disconnect via CoA, dan laporan pemakaian dari radacct.</p>
+                        <p class="project-tech">Laravel 12, Vue 3, Inertia.js, Tailwind CSS</p>
+                        <p class="project-links"><a href="https://github.com/QueenBaee/kasflow" target="_blank">GitHub</a><a href="https://billing.fitnet.my.id" target="_blank">Live Demo</a></p>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
@@ -351,6 +436,51 @@
                     <div class="portfolio-description mt-3">
                         <h5 class="font-weight-bold">Enterprise Accounting System — Sistem Akuntansi Terpadu</h5>
                         <p class="text-muted">Sistem Informasi Akuntansi komprehensif berbasis web dengan prinsip Double-Entry Bookkeeping. Dibangun menggunakan Laravel 10, PostgreSQL, Redis, dan Vanilla JS sebagai SPA tanpa framework frontend. Fitur utama mencakup otomatisasi penyusutan aset, laporan keuangan real-time (Neraca, Laba Rugi, Arus Kas), manajemen Kas & Bank, serta deployment modern dengan Docker dan CI/CD GitHub Actions.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                    <div class="project-card">
+                        <h5>Bintang Lima Enterprise &mdash; Company Profile &amp; CMS</h5>
+                        <p>Website company profile dan CMS untuk perusahaan event production (EO/MICE) di Balikpapan, IKN, dan Samarinda. Dilengkapi manajemen portfolio, layanan, dan konten.</p>
+                        <p class="project-tech">Laravel 13, Filament 5, Tailwind CSS</p>
+                        <p class="project-links"><a href="https://github.com/QueenBaee/bintanglima" target="_blank">GitHub</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                    <div class="project-card">
+                        <h5>PT Kocak Gaming &mdash; Company Profile Website + CMS</h5>
+                        <p>Website company profile dan CMS untuk produsen paperbag luxury, lengkap dengan manajemen konten dan galeri.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                    <div class="project-card">
+                        <h5>Haseera Digital Creative &mdash; Website &amp; CMS</h5>
+                        <p>Website dan CMS untuk digital creative agency, dengan manajemen portfolio dan konten.</p>
+                        <p class="project-tech">Laravel, Filament</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                    <div class="project-card">
+                        <h5>WiFi Ads &mdash; Captive Portal &amp; Manajemen Iklan</h5>
+                        <p>Captive portal WiFi dengan manajemen iklan dan autentikasi FreeRADIUS (CoA), dilengkapi heartbeat anti-fraud.</p>
+                        <p class="project-tech">Laravel, Docker, PostgreSQL, Redis</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                    <div class="project-card">
+                        <h5>Portal Desa WDmangkung</h5>
+                        <p>Portal informasi dan pengaduan desa dengan manajemen konten dan layanan warga.</p>
+                        <p class="project-tech">Laravel, MySQL, Docker, Nginx</p>
+                        <p class="project-links"><a href="https://mangkung.fitnet.my.id" target="_blank">Live Site</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item">
+                    <div class="project-card">
+                        <h5>Kasbot &mdash; Telegram Finance Bot</h5>
+                        <p>Bot Telegram pencatat keuangan pribadi dengan ledger yang bisa diaudit: pemasukan, tagihan, anggaran mingguan, pengingat gajian, dan rekap harian.</p>
+                        <p class="project-tech">Laravel 13</p>
+                        <p class="project-links"><a href="https://github.com/QueenBaee/kasbot" target="_blank">GitHub</a></p>
                     </div>
                 </div>
             </div>
